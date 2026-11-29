@@ -57,11 +57,28 @@ Asegúrate de instalar las siguientes librerías en tu IDE de Arduino:
 **Alejandro Rebolledo**  
 Correo: [arebolledo@udd.cl](mailto:arebolledo@udd.cl)
 
-## Licencia
 
-Este proyecto está licenciado bajo la **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**.
-Consulta el archivo `LICENSE` para más detalles.
+## Licenciamiento propuesto — en revisión
 
-## DESCARGO DE RESPONSABILIDAD
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
 
-**El código se ofrece "tal cual", sin garantías de ningún tipo, explícitas o implícitas, incluyendo pero no limitándose a las garantías de comerciabilidad, idoneidad para un propósito particular y no infracción. En ningún caso el autor será responsable de reclamaciones, daños u otras responsabilidades, ya sea en una acción de contrato, agravio o de otro tipo, que surjan de, fuera de o en conexión con el software o el uso u otros tratos en el software. El usuario utiliza este código y el hardware asociado bajo su propio riesgo.**
+El archivo [`LICENSE`](LICENSE) existente (CC BY-NC 4.0) no se modifica y sigue
+vigente mientras la revisión no concluya.
+
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
+
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
